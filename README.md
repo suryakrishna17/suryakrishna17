@@ -2,7 +2,7 @@
 
 # Hi, Surya Krishna this side ⚡
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=900&color=9D7CD8&center=true&vCenter=true&width=750&lines=Building+accessible+AI+%26+intelligent+systems;Speech+diagnostics+%7C+Computer+Vision+%7C+Full+Stack;President+%40+CodeIO+%7C+BMSCE;Always+curious.+Always+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=900&color=9D7CD8&center=true&vCenter=true&width=780&lines=Building+accessible%2C+edge+%26+regulatory+AI+systems;Speech+diagnostics+%7C+Computer+Vision+%7C+Full+Stack;President+%40+CodeIO+%7C+BMSCE;Always+curious.+Always+building." alt="Typing SVG" />
 
 <br/>
 
@@ -22,14 +22,15 @@
 
 ```bash
 $ fetch --dev
-───────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────────
 os          : Human.exe (Coffee-powered ☕)
 education   : B.E. in CSE @ B.M.S. College of Engineering (9.5 CGPA)
-role        : President @ CodeIO | AI/ML & Full-Stack Engineer
-stack       : React · FastAPI · Node.js · Express · Firebase · Capacitor
-ml / speech : Whisper · pyannote · XGBoost · scikit-learn · Librosa · Gemini
+role        : President @ CodeIO | AI/ML, Edge-AI & Full-Stack Engineer
+languages   : Python · TypeScript · JavaScript · C++ · Java · C · SQL
+stack       : React · FastAPI · Node.js · Express · Vite · Firebase
+ml / edge   : Whisper · XGBoost · Isolation Forest · ESP32 · Gemini
 uptime      : always shipping impactful software
-───────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────────
 ```
 
 ```ts
@@ -38,7 +39,12 @@ const surya: Engineer = {
   location: "Bengaluru, Karnataka, India",
   college: "B.M.S. College of Engineering (CGPA: 9.5 / 10.0)",
   leadership: "President @ CodeIO",
-  focus: ["Accessible & Assistive AI", "Clinical Speech Diagnostics", "Full-Stack Systems"],
+  focus: [
+    "Accessible & Assistive AI",
+    "Evidence-Grounded & Regulatory AI",
+    "Edge-AI Telemetry & Clinical Speech Diagnostics",
+    "Full-Stack Systems",
+  ],
   philosophy: "Learning by building impactful systems with empathy.",
 };
 
@@ -59,9 +65,11 @@ export default surya;
 
 | Project | What it is |
 |:---|:---|
-| 🤟 **Indriya** | Inclusive AI classroom platform for Deaf & Blind students with real-time ISL gloss generation, Braille, speech synthesis, and 250+ animation assets. |
-| 🎙️ **SpeakSense** | Clinical speech diagnostic platform with a 71-feature acoustic extraction pipeline (Parselmouth & Librosa), Whisper Kannada ASR, and SHAP explainability. |
-| 🚨 **ResQNet** | Cross-platform disaster response app (React + Capacitor) with voice-triggered SOS, damage severity classification, and offline-resilient Firestore coordination. |
+| 🛡️ **[VeriScope](https://github.com/suryakrishna17/Veriscope)** | Smart India Hackathon (SIH26261) evidence-grounded AI copilot for AICTE regulatory & document validation, featuring automated extraction, deterministic rules, and hash-chained audit dossiers *(Python, React, TypeScript, Docker)*. |
+| 🔋 **[EV FaultGuard](https://github.com/suryakrishna17/Mini_Project)** | Edge-AI EV battery monitoring & anomaly detection platform pairing bit-verified ESP32 C++ Isolation Forest inference with XGBoost/Random Forest fault diagnosis and live Wi-Fi/Serial BMS telemetry *(FastAPI, React, Vite, ESP32 C++)*. |
+| 🎙️ **[SpeakSense](https://github.com/suryakrishna17/speaksense-project)** | Clinical speech diagnostic platform with a 71-feature acoustic extraction pipeline (Parselmouth & Librosa), Whisper Kannada ASR, pyannote diarization, and SHAP explainability *(Python, FastAPI, React)*. |
+| 🚨 **[ResQNet](https://github.com/suryakrishna17/ResQNet)** | Cross-platform disaster response app with voice-triggered SOS, live hazard map, AI damage severity assessment, and offline-resilient Firestore coordination *(React, Tailwind, Capacitor, Firebase)*. |
+| 🤟 **Indriya** | Inclusive AI classroom platform for Deaf & Blind students with real-time ISL gloss generation, Braille, speech synthesis, WebSocket broadcasting, and 250+ animation assets. |
 | 🎨 **Heritage Hands** | GenAI e-commerce marketplace empowering local artisans with multilingual cataloging in 6+ Indian languages using Google Gemini & Cloud Vision. |
 
 ---
@@ -72,15 +80,15 @@ export default surya;
 
 **Languages & Core CS**  
 <br/>
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" />  
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,c,html,css&theme=dark" />  
 <br/>
-<sub>Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks</sub>
+<sub>Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks • SQL</sub>
 
 <br/><br/>
 
 **Frontend & Mobile**  
 <br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express&theme=dark" />  
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express&theme=dark" />  
 <br/>
 <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
 <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
@@ -90,15 +98,16 @@ export default surya;
 
 **Backend, Cloud & Databases**  
 <br/>
-<img src="https://skillicons.dev/icons?i=fastapi,firebase,mysql&theme=dark" />  
+<img src="https://skillicons.dev/icons?i=fastapi,firebase,mysql,docker,vercel&theme=dark" />  
 <br/>
 <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/FCM_Push_Alerts-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/Google_Cloud_Vision-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
 
 <br/><br/>
 
-**AI / ML & Speech Intelligence**  
+**AI / ML, Speech & Edge Intelligence**  
 <br/>
 <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,anaconda&theme=dark" />  
 <br/>
@@ -110,12 +119,14 @@ export default surya;
 <img src="https://img.shields.io/badge/SHAP-1E1E1E?style=flat-square" />
 <img src="https://img.shields.io/badge/pyannote.audio-FF6F00?style=flat-square" />
 <img src="https://img.shields.io/badge/Librosa-FF4081?style=flat-square" />
+<img src="https://img.shields.io/badge/ESP32_Edge_C++-E7352C?style=flat-square&logo=espressif&logoColor=white" />
 
 <br/><br/>
 
 **Developer Tools**  
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman&theme=dark" />  
+<br/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
 
 </div>
@@ -143,7 +154,7 @@ export default surya;
 ## ✦ GitHub Insights
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=suryakrishna17&theme=tokyonight&no-frame=true&row=1&margin-w=10" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suryakrishna17&theme=tokyonight" />
 </div>
 
 <br/>
@@ -154,11 +165,8 @@ export default surya;
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=suryakrishna17&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suryakrishna17&theme=tokyo-night&hide_border=true"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=suryakrishna17&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suryakrishna17&theme=tokyonight&utcOffset=5.5" />
 </div>
 
 ---
