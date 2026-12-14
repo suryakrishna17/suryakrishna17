@@ -2,13 +2,13 @@
 
 # Hi, Surya Krishna this side ⚡
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=900&color=9D7CD8&center=true&vCenter=true&width=780&lines=Building+accessible%2C+edge+%26+regulatory+AI+systems;Speech+diagnostics+%7C+Computer+Vision+%7C+Full+Stack;President+%40+CodeIO+%7C+BMSCE;Always+curious.+Always+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=900&color=9D7CD8&center=true&vCenter=true&width=820&lines=Ex-Intern+%40+Siemens+%7C+President+%40+CodeIO;Building+agentic%2C+accessible+%26+edge+AI+systems;Speech+diagnostics+%7C+Smart-Grid+AI+%7C+Full+Stack;Always+curious.+Always+building." alt="Typing SVG" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=suryakrishna17&style=flat-square&color=8A63D2&label=Profile+Views)
 
-### Computer Science Undergrad @ BMSCE (9.5 CGPA) • President, CodeIO
+### CS Undergrad @ BMSCE (9.5 CGPA) • Ex-Intern @ Siemens (SIRP) • President, CodeIO
 
 <p>
 <a href="https://github.com/suryakrishna17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -25,10 +25,11 @@ $ fetch --dev
 ───────────────────────────────────────────────────────────────────────
 os          : Human.exe (Coffee-powered ☕)
 education   : B.E. in CSE @ B.M.S. College of Engineering (9.5 CGPA)
-role        : President @ CodeIO | AI/ML, Edge-AI & Full-Stack Engineer
+experience  : Ex-Intern, SIRP @ Siemens (Sep–Nov 2026)
+role        : President @ CodeIO | AI/ML, Agentic & Full-Stack Engineer
 languages   : Python · TypeScript · JavaScript · C++ · Java · C · SQL
-stack       : React · FastAPI · Node.js · Express · Vite · Firebase
-ml / edge   : Whisper · XGBoost · Isolation Forest · ESP32 · Gemini
+stack       : React · FastAPI · Node.js · Express · Vite · Firebase · Mendix
+ml / edge   : Agentic AI · Whisper · XGBoost · Isolation Forest · ESP32
 uptime      : always shipping impactful software
 ───────────────────────────────────────────────────────────────────────
 ```
@@ -38,11 +39,12 @@ uptime      : always shipping impactful software
 const surya: Engineer = {
   location: "Bengaluru, Karnataka, India",
   college: "B.M.S. College of Engineering (CGPA: 9.5 / 10.0)",
+  experience: "Intern, SIRP @ Siemens (Smart-Grid Agentic AI & GridWatch)",
   leadership: "President @ CodeIO",
   focus: [
-    "Accessible & Assistive AI",
-    "Evidence-Grounded & Regulatory AI",
-    "Edge-AI Telemetry & Clinical Speech Diagnostics",
+    "Agentic & Multi-Agent AI Systems",
+    "Accessible & Regulatory AI",
+    "Edge-AI Telemetry & Speech Diagnostics",
     "Full-Stack Systems",
   ],
   philosophy: "Learning by building impactful systems with empathy.",
@@ -58,6 +60,14 @@ export default surya;
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/suryakrishna17/suryakrishna17/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+
+---
+
+## ✦ Experience
+
+### 🏢 **Intern, SIRP — Siemens** *(Sep 2026 – Nov 2026)*
+- Developed an **agentic AI system** in Python for autonomous fault detection and load balancing in smart energy grids, coordinating monitoring/forecasting, diagnostic, response planning, and safety supervisor agents.
+- Delivered **GridWatch**, a **Mendix** application for automated power-grid fault detection and technician dispatch.
 
 ---
 
@@ -120,14 +130,16 @@ export default surya;
 <img src="https://img.shields.io/badge/pyannote.audio-FF6F00?style=flat-square" />
 <img src="https://img.shields.io/badge/Librosa-FF4081?style=flat-square" />
 <img src="https://img.shields.io/badge/ESP32_Edge_C++-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/Agentic_AI-6C63FF?style=flat-square" />
 
 <br/><br/>
 
-**Developer Tools**  
+**Developer Tools & Platforms**  
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman&theme=dark" />  
 <br/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Mendix-0595DB?style=flat-square" />
 
 </div>
 
