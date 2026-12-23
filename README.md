@@ -1,14 +1,13 @@
 <div align="center">
 
-# Hi, Surya Krishna this side ⚡
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:9D7CD8&height=160&section=header&text=Surya%20Krishna&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=CS%20Undergrad%20%40%20BMSCE%20%7C%20Ex-Intern%20%40%20Siemens%20%7C%20President%20%40%20CodeIO&descAlignY=62&descSize=15&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=900&color=9D7CD8&center=true&vCenter=true&width=820&lines=Ex-Intern+%40+Siemens+%7C+President+%40+CodeIO;Building+agentic%2C+accessible+%26+edge+AI+systems;Speech+diagnostics+%7C+Smart-Grid+AI+%7C+Full+Stack;Always+curious.+Always+building." alt="Typing SVG" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=suryakrishna17&style=flat-square&color=8A63D2&label=Profile+Views)
-
-### CS Undergrad @ BMSCE (9.5 CGPA) • Ex-Intern @ Siemens (SIRP) • President, CodeIO
+![Open to Internships](https://img.shields.io/badge/Open_to-SWE_%26_AI/ML_Internships-38BDAE?style=flat-square)
 
 <p>
 <a href="https://github.com/suryakrishna17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -71,18 +70,64 @@ export default surya;
 
 ---
 
-## ✦ Selected Work
+## ✦ Featured Showcase
 
-| Project | What it is |
-|:---|:---|
-| 🔮 **[AstrumOracle](https://github.com/suryakrishna17/AstrumOracle)** | AI-powered Western & Vedic Astrology + Tarot observatory with JPL/VSOP87 ephemeris math (`astronomy-engine`), Kundli Milan, Vimshottari Dasha, and multi-provider AI synthesis *(React 19, TypeScript, Express 5, Tailwind v4)*. |
-| 💼 **[JavaHire](https://github.com/suryakrishna17/JavaHire)** | Production-ready job portal running 100% on the JVM with Virtual Threads, Spring Security RBAC, Flyway migrations, async auditing, and OpenAPI 3.1 *(Java 25 LTS, Spring Boot 4, Thymeleaf, PostgreSQL 17, Docker)*. |
-| 🎙️ **[SpeakSense](https://github.com/suryakrishna17/SpeakSense)** | Universal speech diagnostic engine featuring 86 language-agnostic acoustic features, recording quality gating, and 99+ language Groq Whisper ASR with instant translation *(FastAPI, Praat C++, React 19, Vite, Docker)*. |
-| 🛡️ **[VeriScope](https://github.com/suryakrishna17/Veriscope)** | Smart India Hackathon (SIH26261) evidence-grounded AI copilot for AICTE regulatory & document validation, featuring automated extraction, deterministic rules, and hash-chained audit dossiers *(Python, React, TypeScript, Docker)*. |
-| 🔋 **[EV FaultGuard](https://github.com/suryakrishna17/Mini_Project)** | Edge-AI EV battery monitoring & anomaly detection platform pairing bit-verified ESP32 C++ Isolation Forest inference with XGBoost/Random Forest fault diagnosis and live Wi-Fi/Serial BMS telemetry *(FastAPI, React, Vite, ESP32 C++)*. |
-| 🚨 **[ResQNet](https://github.com/suryakrishna17/ResQNet)** | Cross-platform disaster response app with voice-triggered SOS, live hazard map, AI damage severity assessment, and offline-resilient Firestore coordination *(React, Tailwind, Capacitor, Firebase)*. |
-| 🤟 **Indriya** | Inclusive AI classroom platform for Deaf & Blind students with real-time ISL gloss generation, Braille, speech synthesis, WebSocket broadcasting, and 250+ animation assets. |
-| 🎨 **Heritage Hands** | GenAI e-commerce marketplace empowering local artisans with multilingual cataloging in 6+ Indian languages using Google Gemini & Cloud Vision. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🛡️ VeriScope (SIH26261)</h3>
+<p align="center">
+  <a href="https://veriscope-pi.vercel.app">
+    <img src="https://raw.githubusercontent.com/suryakrishna17/Veriscope/main/docs/screenshots/review.png" alt="VeriScope Review Workspace" width="100%" />
+  </a>
+</p>
+<p align="center">
+  Evidence-grounded AI copilot for AICTE regulatory validation, deterministic rule checking & hash-chained audit dossiers.
+</p>
+<p align="center">
+  <a href="https://veriscope-pi.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/suryakrishna17/Veriscope"><img src="https://img.shields.io/badge/GitHub_Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">💼 JavaHire (Pure JVM Portal)</h3>
+<p align="center">
+  <a href="https://github.com/suryakrishna17/JavaHire">
+    <img src="https://raw.githubusercontent.com/suryakrishna17/JavaHire/main/docs/screenshots/swagger-ui.png" alt="JavaHire OpenAPI 3.1 Swagger UI" width="100%" />
+  </a>
+</p>
+<p align="center">
+  Full-stack job portal running 100% on Java 25 LTS + Spring Boot 4, Virtual Threads, RBAC, Flyway & OpenAPI 3.1.
+</p>
+<p align="center">
+  <a href="https://github.com/suryakrishna17/JavaHire"><img src="https://img.shields.io/badge/GitHub_Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+</td>
+</tr>
+</table>
+
+### 🚀 Selected Work
+
+| Project | What it is | Links |
+|:---|:---|:---:|
+| 🛡️ **[VeriScope](https://github.com/suryakrishna17/Veriscope)** | Smart India Hackathon (SIH26261) evidence-grounded AI copilot for AICTE institutional validation & audit dossiers *(Python, React, TypeScript, Docker)*. | [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://veriscope-pi.vercel.app) [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/Veriscope) |
+| 🎙️ **[SpeakSense](https://github.com/suryakrishna17/SpeakSense)** | Universal speech diagnostic engine featuring 86 acoustic features, recording quality gating, and 99+ language Groq Whisper ASR *(FastAPI, Praat C++, React 19, Vite, Docker)*. | [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://speak-sense-eight.vercel.app) [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/SpeakSense) |
+| 💼 **[JavaHire](https://github.com/suryakrishna17/JavaHire)** | Production-ready job portal running 100% on the JVM with Virtual Threads, Spring Security RBAC, Flyway migrations & OpenAPI 3.1 *(Java 25, Spring Boot 4, PostgreSQL 17)*. | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/JavaHire) |
+| 🔋 **[EV FaultGuard](https://github.com/suryakrishna17/Mini_Project)** | Edge-AI EV battery monitoring & anomaly detection pairing bit-verified ESP32 C++ Isolation Forest with XGBoost/Random Forest *(FastAPI, React, Vite, ESP32 C++)*. | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/Mini_Project) |
+
+<details>
+<summary><b>📂 More Projects (AstrumOracle, ResQNet, Indriya, Heritage Hands)</b></summary>
+
+<br/>
+
+| Project | What it is | Links |
+|:---|:---|:---:|
+| 🔮 **[AstrumOracle](https://github.com/suryakrishna17/AstrumOracle)** | AI-powered Western & Vedic Astrology + Tarot observatory with JPL/VSOP87 ephemeris math (`astronomy-engine`), Kundli Milan, Vimshottari Dasha & multi-provider AI synthesis *(React 19, TypeScript, Express 5, Tailwind v4)*. | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/AstrumOracle) |
+| 🚨 **[ResQNet](https://github.com/suryakrishna17/ResQNet)** | Cross-platform disaster response app with voice-triggered SOS, live hazard map, AI damage severity assessment & offline-resilient Firestore coordination *(React, Tailwind, Capacitor, Firebase)*. | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryakrishna17/ResQNet) |
+| 🤟 **Indriya** | Inclusive AI classroom platform for Deaf & Blind students with real-time ISL gloss generation, Braille, speech synthesis, WebSocket broadcasting & 250+ animation assets. | — |
+| 🎨 **Heritage Hands** | GenAI e-commerce marketplace empowering local artisans with multilingual cataloging in 6+ Indian languages using Google Gemini & Cloud Vision. | — |
+
+</details>
 
 ---
 
@@ -199,3 +244,5 @@ export default surya;
 <sub>Snake animation powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:9D7CD8&height=100&section=footer" width="100%" />
