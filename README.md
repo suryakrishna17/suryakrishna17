@@ -28,7 +28,7 @@ education   : B.E. in CSE @ B.M.S. College of Engineering (9.5 CGPA)
 experience  : Ex-Intern, SIRP @ Siemens (Sep–Nov 2026)
 role        : President @ CodeIO | AI/ML, Agentic & Full-Stack Engineer
 languages   : Python · TypeScript · JavaScript · C++ · Java · C · SQL
-stack       : React · FastAPI · Node.js · Express · Vite · Firebase · Mendix
+stack       : React · Spring Boot · FastAPI · Node.js · Express · PostgreSQL · Mendix
 ml / edge   : Agentic AI · Whisper · XGBoost · Isolation Forest · ESP32
 uptime      : always shipping impactful software
 ───────────────────────────────────────────────────────────────────────
@@ -75,9 +75,11 @@ export default surya;
 
 | Project | What it is |
 |:---|:---|
+| 🔮 **[AstrumOracle](https://github.com/suryakrishna17/AstrumOracle)** | AI-powered Western & Vedic Astrology + Tarot observatory with JPL/VSOP87 ephemeris math (`astronomy-engine`), Kundli Milan, Vimshottari Dasha, and multi-provider AI synthesis *(React 19, TypeScript, Express 5, Tailwind v4)*. |
+| 💼 **[JavaHire](https://github.com/suryakrishna17/JavaHire)** | Production-ready job portal running 100% on the JVM with Virtual Threads, Spring Security RBAC, Flyway migrations, async auditing, and OpenAPI 3.1 *(Java 25 LTS, Spring Boot 4, Thymeleaf, PostgreSQL 17, Docker)*. |
+| 🎙️ **[SpeakSense](https://github.com/suryakrishna17/SpeakSense)** | Universal speech diagnostic engine featuring 86 language-agnostic acoustic features, recording quality gating, and 99+ language Groq Whisper ASR with instant translation *(FastAPI, Praat C++, React 19, Vite, Docker)*. |
 | 🛡️ **[VeriScope](https://github.com/suryakrishna17/Veriscope)** | Smart India Hackathon (SIH26261) evidence-grounded AI copilot for AICTE regulatory & document validation, featuring automated extraction, deterministic rules, and hash-chained audit dossiers *(Python, React, TypeScript, Docker)*. |
 | 🔋 **[EV FaultGuard](https://github.com/suryakrishna17/Mini_Project)** | Edge-AI EV battery monitoring & anomaly detection platform pairing bit-verified ESP32 C++ Isolation Forest inference with XGBoost/Random Forest fault diagnosis and live Wi-Fi/Serial BMS telemetry *(FastAPI, React, Vite, ESP32 C++)*. |
-| 🎙️ **[SpeakSense](https://github.com/suryakrishna17/speaksense-project)** | Clinical speech diagnostic platform with a 71-feature acoustic extraction pipeline (Parselmouth & Librosa), Whisper Kannada ASR, pyannote diarization, and SHAP explainability *(Python, FastAPI, React)*. |
 | 🚨 **[ResQNet](https://github.com/suryakrishna17/ResQNet)** | Cross-platform disaster response app with voice-triggered SOS, live hazard map, AI damage severity assessment, and offline-resilient Firestore coordination *(React, Tailwind, Capacitor, Firebase)*. |
 | 🤟 **Indriya** | Inclusive AI classroom platform for Deaf & Blind students with real-time ISL gloss generation, Braille, speech synthesis, WebSocket broadcasting, and 250+ animation assets. |
 | 🎨 **Heritage Hands** | GenAI e-commerce marketplace empowering local artisans with multilingual cataloging in 6+ Indian languages using Google Gemini & Cloud Vision. |
@@ -108,8 +110,9 @@ export default surya;
 
 **Backend, Cloud & Databases**  
 <br/>
-<img src="https://skillicons.dev/icons?i=fastapi,firebase,mysql,docker,vercel&theme=dark" />  
+<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,firebase,docker,vercel&theme=dark" />  
 <br/>
+<img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/FCM_Push_Alerts-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/Google_Cloud_Vision-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
@@ -123,6 +126,7 @@ export default surya;
 <br/>
 <img src="https://img.shields.io/badge/Google_Gemini-8E75C2?style=flat-square&logo=google&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI_Whisper-00A67E?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq_Whisper-F55036?style=flat-square" />
 <img src="https://img.shields.io/badge/XGBoost-016B9E?style=flat-square&logo=xgboost&logoColor=white" />
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
